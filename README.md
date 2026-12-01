@@ -23,7 +23,11 @@
 <h3>Final-Year Project · Write App</h3>
 <p>My team built Write App, a server-based editor that helps researchers format papers online. Its custom formatting feature lets users adapt the layout to their requirements.</p>
 </td>
-<td width="32%" valign="top" align="center"><img src="./faheem-portrait.png" alt="Professional portrait of Faheem Bin Salam" width="275"></td>
+<td width="32%" valign="top" align="center"><img src="./faheem-portrait.png" alt="Professional portrait of Faheem Bin Salam" width="275">
+<p><strong>Have a website project in mind?</strong></p>
+<p>Whether you’re launching a new site, refreshing an existing one, or setting up an online store, I can help you build something that’s easy to use and manage.</p>
+<p><a href="mailto:faheembinsalam@gmail.com"><strong>Let’s discuss your project →</strong></a></p>
+</td>
 </tr>
 </table>
 
