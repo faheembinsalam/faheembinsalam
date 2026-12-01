@@ -110,7 +110,7 @@
 
 ### Portfolio at a glance
 
-![2026 portfolio listings: September 7, October 7, November 7. Total 21.](https://github.com/faheembinsalam/faheembinsalam/raw/58edfabab222456bd0585c5503166bdbb9880cdb/projects-by-month.svg)
+<p align="center"><img src="https://github.com/faheembinsalam/faheembinsalam/raw/58edfabab222456bd0585c5503166bdbb9880cdb/projects-by-month.svg" alt="2026 portfolio listings: September 7, October 7, November 7. Total 21." width="100%"></p>
 
 *Counts reflect the projects listed in each showcase group.*
 
