@@ -1,8 +1,31 @@
 ![Faheem Bin Salam — WordPress & Shopify Developer, Senior Web Developer at Cyberonix, Karachi, Pakistan](./portfolio-banner.svg)
 
-I build and maintain business websites and online stores. Over the past seven years, I’ve worked with clients in the United States, Canada, Australia, and Pakistan.
+[**Contact me**](#get-in-touch) · [Email me](mailto:faheembinsalam@gmail.com) · [Selected Projects](#selected-projects)
 
-[**Contact me**](#get-in-touch) · [Email me](mailto:faheembinsalam@gmail.com)
+## About Me
+
+<table>
+<tr>
+<td width="68%" valign="top">
+<p>I’m a Senior Web Developer at Cyberonix in Karachi, Pakistan. I have seven years of experience building and maintaining business websites and online stores for clients in the United States, Canada, Australia, and Pakistan. I work with WordPress, WooCommerce, Shopify, and PHP.</p>
+<h3>Education</h3>
+<ul>
+<li><strong>BS in Computer Science</strong> · Federal Urdu University (2015–2018)</li>
+<li><strong>Intermediate in Pre-Engineering</strong> · Government Degree College, Stadium Road, Karachi (2011–2013)</li>
+</ul>
+<h3>Courses and Training</h3>
+<ul>
+<li>Certificate in Information Technology (CIT)</li>
+<li>Cisco IT Essentials</li>
+<li>Cisco Get Connected</li>
+<li>Video editing and typing (45 words per minute)</li>
+</ul>
+<h3>Final-Year Project · Write App</h3>
+<p>My team built Write App, a server-based editor that helps researchers format papers online. Its custom formatting feature lets users adapt the layout to their requirements.</p>
+</td>
+<td width="32%" valign="top" align="center"><img src="./faheem-portrait.png" alt="Professional portrait of Faheem Bin Salam" width="275"></td>
+</tr>
+</table>
 
 ## Selected Projects
 
