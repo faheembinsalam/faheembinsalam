@@ -2,6 +2,8 @@
 
 I build and maintain business websites and online stores. Over the past seven years, I’ve worked with clients in the United States, Canada, Australia, and Pakistan.
 
+[**Contact me**](#get-in-touch) · [Email me](mailto:faheembinsalam@gmail.com)
+
 ## Selected Projects
 
 <table>
@@ -13,6 +15,12 @@ I build and maintain business websites and online stores. Over the past seven ye
 <td width="50%" valign="top" align="center"><a href="https://hopecareplusservices.com.au/"><img src="./project-03.png" alt="Hope Care Plus Services homepage preview" width="460"></a><br><a href="https://hopecareplusservices.com.au/"><strong>Hope Care Plus Services</strong></a></td>
 <td width="50%" valign="top" align="center"><a href="https://modernskinbartx.com/"><img src="./project-04.png" alt="Modern Skin Bar TX homepage preview" width="460"></a><br><a href="https://modernskinbartx.com/"><strong>Modern Skin Bar TX</strong></a></td>
 </tr>
+</table>
+
+<details>
+<summary><strong>Show more projects (17)</strong></summary>
+
+<table>
 <tr>
 <td width="50%" valign="top" align="center"><a href="https://pfat.ca/"><img src="./project-05.png" alt="PFAT homepage preview" width="460"></a><br><a href="https://pfat.ca/"><strong>PFAT</strong></a></td>
 <td width="50%" valign="top" align="center"><a href="https://churchforu.com/"><img src="./project-06.png" alt="Church For U homepage preview" width="460"></a><br><a href="https://churchforu.com/"><strong>Church For U</strong></a></td>
@@ -48,6 +56,8 @@ I build and maintain business websites and online stores. Over the past seven ye
 </table>
 
 [Infuse Me IV](https://infusemeiv.com.au/)
+
+</details>
 
 ## Services
 
