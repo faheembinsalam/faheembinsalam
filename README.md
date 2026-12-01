@@ -26,7 +26,7 @@
 <td width="32%" valign="top" align="center"><img src="./faheem-portrait.png" alt="Professional portrait of Faheem Bin Salam" width="275">
 <p><strong>Have a website project in mind?</strong></p>
 <p>Whether you’re launching a new site, refreshing an existing one, or setting up an online store, I can help you build something that’s easy to use and manage.</p>
-<p><a href="mailto:faheembinsalam@gmail.com"><strong>Let’s discuss your project →</strong></a></p>
+<p><a href="mailto:faheembinsalam@gmail.com"><strong>Let’s discuss your project →</strong></a><br><a href="https://wa.me/923411300244"><strong>Chat on WhatsApp →</strong></a></p>
 </td>
 </tr>
 </table>
@@ -101,4 +101,5 @@ Tell me what you’re building or what you’d like to improve on your existing 
 
 - **Email:** [faheembinsalam@gmail.com](mailto:faheembinsalam@gmail.com)
 - **Phone:** +92 341 1300244
+- **WhatsApp:** [Chat on WhatsApp](https://wa.me/923411300244)
 - **Social:** [LinkedIn](https://www.linkedin.com/in/faheem-bin-salam-284713121/) · [Facebook](https://www.facebook.com/faheem.khan.33046736/) · [Instagram](https://www.instagram.com/faheem_bin_salam/)
