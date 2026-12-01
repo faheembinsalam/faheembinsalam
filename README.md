@@ -141,9 +141,7 @@
 
 ### Portfolio at a glance
 
-| July | August | September | October | November | Total |
-| ---: | ---: | ---: | ---: | ---: | ---: |
-| 6 | 6 | 7 | 7 | 7 | **33** |
+<img src="./project-showcase-chart.svg" alt="Project listings by month: July 6, August 6, September 7, October 7, November 7. Total 33 projects." width="100%">
 
 *Months are showcase groups.*
 
