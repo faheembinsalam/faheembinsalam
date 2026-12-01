@@ -118,12 +118,12 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>WordPress Development</h3><p>Launch a mobile-friendly business website or refresh an existing one with a design your team can manage.</p><p><strong>Business websites · Redesigns · PHP customization</strong></p></td>
-<td width="50%" valign="top"><h3>WooCommerce Development</h3><p>Turn your WordPress site into an online store with a clear product catalog and a straightforward checkout.</p><p><strong>Store setup · Product catalogs · Payment configuration</strong></p></td>
+<td width="50%" valign="middle"><div><strong>WordPress Development</strong><br><br>Launch a mobile-friendly business website or refresh an existing one with a design your team can manage.<br><br><strong>Business websites · Redesigns · PHP customization</strong></div></td>
+<td width="50%" valign="middle"><div><strong>WooCommerce Development</strong><br><br>Turn your WordPress site into an online store with a clear product catalog and a straightforward checkout.<br><br><strong>Store setup · Product catalogs · Payment configuration</strong></div></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>Shopify Development</h3><p>Set up a Shopify store with a theme that reflects your brand and makes products easy to find.</p><p><strong>Store setup · Theme customization · Product organization</strong></p></td>
-<td width="50%" valign="top"><h3>Website Maintenance</h3><p>Keep your website up to date and get help diagnosing issues as they come up.</p><p><strong>Updates · Troubleshooting · Ongoing support</strong></p></td>
+<td width="50%" valign="middle"><div><strong>Shopify Development</strong><br><br>Set up a Shopify store with a theme that reflects your brand and makes products easy to find.<br><br><strong>Store setup · Theme customization · Product organization</strong></div></td>
+<td width="50%" valign="middle"><div><strong>Website Maintenance</strong><br><br>Keep your website up to date and get help diagnosing issues as they come up.<br><br><strong>Updates · Troubleshooting · Ongoing support</strong></div></td>
 </tr>
 </table>
 
