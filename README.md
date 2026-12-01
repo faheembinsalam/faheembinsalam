@@ -29,7 +29,25 @@ I build and maintain business websites and online stores. Over the past seven ye
 <td width="50%" valign="top" align="center"><a href="https://myobilitymethod.com/"><img src="./project-11.png" alt="Myobility Method homepage preview" width="460"></a><br><a href="https://myobilitymethod.com/"><strong>Myobility Method</strong></a></td>
 <td width="50%" valign="top" align="center"><a href="https://nirohookah.com"><img src="./project-12.png" alt="Niro Hookah homepage preview" width="460"></a><br><a href="https://nirohookah.com"><strong>Niro Hookah</strong></a></td>
 </tr>
+<tr>
+<td width="50%" valign="top" align="center"><a href="https://nexuscollege.nsw.edu.au/"><img src="./project-13.png" alt="Nexus College homepage preview" width="460"></a><br><a href="https://nexuscollege.nsw.edu.au/"><strong>Nexus College</strong></a></td>
+<td width="50%" valign="top" align="center"><a href="https://measuredbuildingsolutions.com.au/"><img src="./project-14.png" alt="Measured Building Solutions homepage preview" width="460"></a><br><a href="https://measuredbuildingsolutions.com.au/"><strong>Measured Building Solutions</strong></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><a href="https://concordiaworld.org/"><img src="./project-15.png" alt="Concordia World homepage preview" width="460"></a><br><a href="https://concordiaworld.org/"><strong>Concordia World</strong></a></td>
+<td width="50%" valign="top" align="center"><a href="https://dumpster-kings.com/"><img src="./project-17.png" alt="Dumpster Kings homepage preview" width="460"></a><br><a href="https://dumpster-kings.com/"><strong>Dumpster Kings</strong></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><a href="https://secretpalacetampa.com/"><img src="./project-18.png" alt="Secret Palace Tampa homepage preview" width="460"></a><br><a href="https://secretpalacetampa.com/"><strong>Secret Palace Tampa</strong></a></td>
+<td width="50%" valign="top" align="center"><a href="https://wiredwrightsolutions.com.au/"><img src="./project-19.png" alt="Wired Wright Solutions homepage preview" width="460"></a><br><a href="https://wiredwrightsolutions.com.au/"><strong>Wired Wright Solutions</strong></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center"><a href="https://www.bigtonylaw.com/"><img src="./project-20.png" alt="Big Tony Law homepage preview" width="460"></a><br><a href="https://www.bigtonylaw.com/"><strong>Big Tony Law</strong></a></td>
+<td width="50%" valign="top" align="center"><a href="https://ddycorp.com/"><img src="./project-21.png" alt="DDY Corp homepage preview" width="460"></a><br><a href="https://ddycorp.com/"><strong>DDY Corp</strong></a></td>
+</tr>
 </table>
+
+[Infuse Me IV](https://infusemeiv.com.au/)
 
 ## Services
 
