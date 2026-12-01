@@ -1,6 +1,6 @@
 ![Faheem Bin Salam — WordPress & Shopify Developer, Senior Web Developer at Cyberonix, Karachi, Pakistan](./portfolio-banner.svg)
 
-[**Contact me**](#get-in-touch) · [Email me](mailto:faheembinsalam@gmail.com) · [Selected Projects](#selected-projects)
+[**View Portfolio ↗**](https://faheembinsalam.github.io/faheembinsalam/) · [Contact me](#get-in-touch) · [Email me](mailto:faheembinsalam@gmail.com) · [Selected Projects](#selected-projects)
 
 ## About Me
 
@@ -39,28 +39,27 @@
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://primeprovisions.ca/"><img src="./project-01.png" alt="Prime Provisions homepage preview" width="460"></a><br><a href="https://primeprovisions.ca/"><strong>Prime Provisions</strong></a></td>
-<td width="50%" valign="top" align="center"><a href="https://sonidocelestial.com/"><img src="./project-02.png" alt="Sonido Celestial homepage preview" width="460"></a><br><a href="https://sonidocelestial.com/"><strong>Sonido Celestial</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://primeprovisions.ca/"><img src="./project-01.png" alt="Prime Provisions homepage preview" width="460"><br><strong>Prime Provisions</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://sonidocelestial.com/"><img src="./project-02.png" alt="Sonido Celestial homepage preview" width="460"><br><strong>Sonido Celestial</strong></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://hopecareplusservices.com.au/"><img src="./project-03.png" alt="Hope Care Plus Services homepage preview" width="460"></a><br><a href="https://hopecareplusservices.com.au/"><strong>Hope Care Plus Services</strong></a></td>
-<td width="50%" valign="top" align="center"><a href="https://modernskinbartx.com/"><img src="./project-04.png" alt="Modern Skin Bar TX homepage preview" width="460"></a><br><a href="https://modernskinbartx.com/"><strong>Modern Skin Bar TX</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://hopecareplusservices.com.au/"><img src="./project-03.png" alt="Hope Care Plus Services homepage preview" width="460"><br><strong>Hope Care Plus Services</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://modernskinbartx.com/"><img src="./project-04.png" alt="Modern Skin Bar TX homepage preview" width="460"><br><strong>Modern Skin Bar TX</strong></a></td>
 </tr>
 </table>
 
 <details>
-<summary><strong>Show more projects (17)</strong></summary>
+<summary><strong>Show more projects (29)</strong></summary>
 
 #### More from the November showcase
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://pfat.ca/"><img src="./project-05.png" alt="PFAT homepage preview" width="460"></a><br><a href="https://pfat.ca/"><strong>PFAT</strong></a></td>
-<td width="50%" valign="top" align="center"><a href="https://churchforu.com/"><img src="./project-06.png" alt="Church For U homepage preview" width="460"></a><br><a href="https://churchforu.com/"><strong>Church For U</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://pfat.ca/"><img src="./project-05.png" alt="PFAT homepage preview" width="460"><br><strong>PFAT</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://churchforu.com/"><img src="./project-06.png" alt="Church For U homepage preview" width="460"><br><strong>Church For U</strong></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://thestrawcafe.com/"><img src="./project-07.png" alt="The Straw Cafe homepage preview" width="460"></a><br><a href="https://thestrawcafe.com/"><strong>The Straw Cafe</strong></a></td>
-<td width="50%"></td>
+<td width="50%" align="center" valign="top"><a href="https://thestrawcafe.com/"><img src="./project-07.png" alt="The Straw Cafe homepage preview" width="460"><br><strong>The Straw Cafe</strong></a></td>
 </tr>
 </table>
 
@@ -68,20 +67,19 @@
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://willettworkcontracting.com/"><img src="./project-08.png" alt="Willett Work Contracting homepage preview" width="460"></a><br><a href="https://willettworkcontracting.com/"><strong>Willett Work Contracting</strong></a></td>
-<td width="50%" valign="top" align="center"><a href="https://hydra-max.ca/"><img src="./project-09.png" alt="Hydra-Max homepage preview" width="460"></a><br><a href="https://hydra-max.ca/"><strong>Hydra-Max</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://silvertrader.ai/"><img src="./project-22.png" alt="Silver Trader homepage preview" width="460"><br><strong>Silver Trader</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.theskineffect.com.au/"><img src="./project-23.png" alt="The Skin Effect homepage preview" width="460"><br><strong>The Skin Effect</strong></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://wesleysforchoice.com.au/"><img src="./project-10.png" alt="Wesleys for Choice homepage preview" width="460"></a><br><a href="https://wesleysforchoice.com.au/"><strong>Wesleys for Choice</strong></a></td>
-<td width="50%" valign="top" align="center"><a href="https://myobilitymethod.com/"><img src="./project-11.png" alt="Myobility Method homepage preview" width="460"></a><br><a href="https://myobilitymethod.com/"><strong>Myobility Method</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://fbelectricity.com/"><img src="./project-24.png" alt="ElectriCity LLC homepage preview" width="460"><br><strong>ElectriCity LLC</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://healthzonemd.com/"><img src="./project-25.png" alt="HealthZone MD homepage preview" width="460"><br><strong>HealthZone MD</strong></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://nirohookah.com"><img src="./project-12.png" alt="Niro Hookah homepage preview" width="460"></a><br><a href="https://nirohookah.com"><strong>Niro Hookah</strong></a></td>
-<td width="50%" valign="top" align="center"><a href="https://nexuscollege.nsw.edu.au/"><img src="./project-13.png" alt="Nexus College homepage preview" width="460"></a><br><a href="https://nexuscollege.nsw.edu.au/"><strong>Nexus College</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://willettworkcontracting.com/"><img src="./project-08.png" alt="Willett Work Contracting homepage preview" width="460"><br><strong>Willett Work Contracting</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://hydra-max.ca/"><img src="./project-09.png" alt="Hydra-Max homepage preview" width="460"><br><strong>Hydra-Max</strong></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://measuredbuildingsolutions.com.au/"><img src="./project-14.png" alt="Measured Building Solutions homepage preview" width="460"></a><br><a href="https://measuredbuildingsolutions.com.au/"><strong>Measured Building Solutions</strong></a></td>
-<td width="50%"></td>
+<td width="50%" align="center" valign="top"><a href="https://wesleysforchoice.com.au/"><img src="./project-10.png" alt="Wesleys for Choice homepage preview" width="460"><br><strong>Wesleys for Choice</strong></a></td>
 </tr>
 </table>
 
@@ -89,20 +87,53 @@
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://concordiaworld.org/"><img src="./project-15.png" alt="Concordia World homepage preview" width="460"></a><br><a href="https://concordiaworld.org/"><strong>Concordia World</strong></a></td>
-<td width="50%" valign="top" align="center"><a href="https://dumpster-kings.com/"><img src="./project-17.png" alt="Dumpster Kings homepage preview" width="460"></a><br><a href="https://dumpster-kings.com/"><strong>Dumpster Kings</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://myobilitymethod.com/"><img src="./project-11.png" alt="Myobility Method homepage preview" width="460"><br><strong>Myobility Method</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://nirohookah.com/"><img src="./project-12.png" alt="Niro Hookah homepage preview" width="460"><br><strong>Niro Hookah</strong></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://secretpalacetampa.com/"><img src="./project-18.png" alt="Secret Palace Tampa homepage preview" width="460"></a><br><a href="https://secretpalacetampa.com/"><strong>Secret Palace Tampa</strong></a></td>
-<td width="50%" valign="top" align="center"><a href="https://wiredwrightsolutions.com.au/"><img src="./project-19.png" alt="Wired Wright Solutions homepage preview" width="460"></a><br><a href="https://wiredwrightsolutions.com.au/"><strong>Wired Wright Solutions</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://nexuscollege.nsw.edu.au/"><img src="./project-13.png" alt="Nexus College homepage preview" width="460"><br><strong>Nexus College</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://measuredbuildingsolutions.com.au/"><img src="./project-14.png" alt="Measured Building Solutions homepage preview" width="460"><br><strong>Measured Building Solutions</strong></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://www.bigtonylaw.com/"><img src="./project-20.png" alt="Big Tony Law homepage preview" width="460"></a><br><a href="https://www.bigtonylaw.com/"><strong>Big Tony Law</strong></a></td>
-<td width="50%" valign="top" align="center"><a href="https://ddycorp.com/"><img src="./project-21.png" alt="DDY Corp homepage preview" width="460"></a><br><a href="https://ddycorp.com/"><strong>DDY Corp</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://amzioo.com/"><img src="./project-26.png" alt="Amzioo homepage preview" width="460"><br><strong>Amzioo</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://gracegivendesigns.com/"><img src="./project-27.png" alt="Grace Given Designs homepage preview" width="460"><br><strong>Grace Given Designs</strong></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://infusemeiv.com.au/"><strong>Infuse Me IV</strong></a></td>
-<td width="50%"></td>
+<td width="50%" align="center" valign="top"><a href="https://ballahrecords.com/"><img src="./project-28.png" alt="Ballah Records homepage preview" width="460"><br><strong>Ballah Records</strong></a></td>
+</tr>
+</table>
+
+#### August 2026
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://hopeinacommunity.org/"><img src="./project-29.png" alt="Hope of a Higher Glory Community Church homepage preview" width="460"><br><strong>Hope of a Higher Glory Community Church</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://concordiaworld.org/"><img src="./project-15.png" alt="Concordia World homepage preview" width="460"><br><strong>Concordia World</strong></a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://dumpster-kings.com/"><img src="./project-17.png" alt="Dumpster Kings homepage preview" width="460"><br><strong>Dumpster Kings</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://secretpalacetampa.com/"><img src="./project-18.png" alt="Secret Palace Tampa homepage preview" width="460"><br><strong>Secret Palace Tampa</strong></a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://wiredwrightsolutions.com.au/"><img src="./project-19.png" alt="Wired Wright Solutions homepage preview" width="460"><br><strong>Wired Wright Solutions</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.bigtonylaw.com/"><img src="./project-20.png" alt="Big Tony Law homepage preview" width="460"><br><strong>Big Tony Law</strong></a></td>
+</tr>
+</table>
+
+#### July 2026
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://ddycorp.com/"><img src="./project-21.png" alt="DDY Corp homepage preview" width="460"><br><strong>DDY Corp</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://infusemeiv.com.au/"><strong>Infuse Me IV</strong></a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://redanpharmacy.com/"><img src="./project-30.png" alt="Redan Community Pharmacy homepage preview" width="460"><br><strong>Redan Community Pharmacy</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://universalpainting.group/"><img src="./project-31.png" alt="Universal Painting homepage preview" width="460"><br><strong>Universal Painting</strong></a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.autismwonders.org/"><img src="./project-32.png" alt="Autism Wonders homepage preview" width="460"><br><strong>Autism Wonders</strong></a></td>
+<td width="50%" align="center" valign="top"><a href="https://locreeda.org/"><img src="./project-33.png" alt="Locust Creek EDA homepage preview" width="460"><br><strong>Locust Creek EDA</strong></a></td>
 </tr>
 </table>
 
@@ -110,9 +141,11 @@
 
 ### Portfolio at a glance
 
-<p align="center"><img src="https://github.com/faheembinsalam/faheembinsalam/raw/58edfabab222456bd0585c5503166bdbb9880cdb/projects-by-month.svg" alt="2026 portfolio listings: September 7, October 7, November 7. Total 21." width="100%"></p>
+| July | August | September | October | November | Total |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 6 | 6 | 7 | 7 | 7 | **33** |
 
-*Counts reflect the projects listed in each showcase group.*
+*Months are showcase groups.*
 
 ## Services
 
