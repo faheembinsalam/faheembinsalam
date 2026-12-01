@@ -35,6 +35,10 @@
 
 ### 2026 Project Showcase
 
+![Portfolio project listings in 2026. September 7, October 7, November 7.](./projects-by-month.svg)
+
+**21 projects in this showcase** · September 7 · October 7 · November 7
+
 Month labels organize the portfolio display. Project completion dates have not been recorded here.
 
 #### November 2026
