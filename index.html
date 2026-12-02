@@ -174,14 +174,22 @@ body > header nav a[aria-current="location"] { background: #233e44; color: #b6ff
 
 #process > h2 { margin-bottom: 1.25rem; }
 .process-intro { max-width: 64ch; }
-.process-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.25rem 0; padding: 0; list-style: none; }
-.process-steps li, .process-brief { background: var(--panel); border: 1px solid var(--line); border-radius: .75rem; padding: 1.15rem; }
-.process-steps h3, .process-brief h3 { margin: 0 0 .6rem; color: var(--text); }
-.process-steps p { margin: 0; }
-.process-brief { border-inline-start: 3px solid var(--mint); }
-.process-brief ul { padding-inline-start: 1.15rem; margin: 0 0 .9rem; }
-.process-brief li + li { margin-top: .35rem; }
-@media (max-width: 620px) { .process-steps { grid-template-columns: 1fr; } }
+.process-timeline { --marker: 2.35rem; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1.35rem; margin: 1.8rem 0; padding: 0; list-style: none; position: relative; }
+.process-timeline::before { content: ''; position: absolute; top: calc(var(--marker) / 2); left: 0; right: calc((100% - 4.05rem) / 4 + .175rem); border-top: 1px solid var(--line); }
+.process-timeline li { position: relative; }
+.process-number { display: grid; place-items: center; width: var(--marker); aspect-ratio: 1; border: 1px solid var(--mint); border-radius: 50%; color: var(--mint); background: var(--bg); font-weight: 750; margin-bottom: .8rem; }
+.process-timeline h3 { margin: 0 0 .45rem; color: var(--text); }
+.process-timeline p { margin: 0 0 .65rem; }
+.process-deliverable strong { display: block; color: var(--mint); font-size: .8rem; }
+.process-checklist { margin: 0 0 1.15rem; }
+.process-checklist ul { margin-top: .2rem; padding-inline-start: 1.15rem; }
+.process-checklist li + li { margin-top: .35rem; }
+@media (max-width: 800px) {
+  .process-timeline { grid-template-columns: 1fr; }
+  .process-timeline::before { top: 0; bottom: 0; left: calc(var(--marker) / 2); right: auto; border-top: 0; border-left: 1px solid var(--line); }
+  .process-timeline li { padding-inline-start: calc(var(--marker) + .9rem); min-height: var(--marker); }
+  .process-number { position: absolute; top: 0; left: 0; }
+}
 </style><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2236%22%20height%3D%2236%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%2391eac7%22%2F%3E%3Cpath%20d%3D%22M8%2041V23h12m-12%209h10m9%209V23h6a4.5%204.5%200%200%201%200%209h-6m6%200a4.5%204.5%200%200%201%200%209h-6m29-18h-7a4.5%204.5%200%200%200%200%209h3a4.5%204.5%200%200%201%200%209h-8%22%20fill%3D%22none%22%20stroke%3D%22%23101820%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"></head><body id="top"><header><div class="wrap"><strong style="display:inline-flex;align-items:center;gap:.65rem"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2236%22%20height%3D%2236%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%2391eac7%22%2F%3E%3Cpath%20d%3D%22M8%2041V23h12m-12%209h10m9%209V23h6a4.5%204.5%200%200%201%200%209h-6m6%200a4.5%204.5%200%200%201%200%209h-6m29-18h-7a4.5%204.5%200%200%200%200%209h3a4.5%204.5%200%200%201%200%209h-8%22%20fill%3D%22none%22%20stroke%3D%22%23101820%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E" alt="" width="36" height="36">Faheem Bin Salam</strong><nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></div></header><main class="wrap">
 <section class="hero" aria-labelledby="name"><div class="hero-copy"><h1 id="name">Faheem Bin Salam</h1><p class="role">WordPress &amp; Shopify Developer</p><p>Senior Web Developer · Karachi, Pakistan</p><div class="links"><a class="button" href="https://wa.me/923411300244">Chat on WhatsApp</a><a href="#projects">View projects</a></div></div><div class="tech-orbit"><ul class="tech-wheel" aria-label="Technologies"><li style="--x:50.00%;--y:12.00%;--tech-color:#8dd6f5"><span class="tech-counter"><span class="tech-icon" tabindex="0" aria-label="WordPress"><span aria-hidden="true">W</span><span class="tech-label" aria-hidden="true">WordPress</span></span></span></li><li style="--x:76.87%;--y:23.13%;--tech-color:#b9ed82"><span class="tech-counter"><span class="tech-icon" tabindex="0" aria-label="Shopify"><span aria-hidden="true">S</span><span class="tech-label" aria-hidden="true">Shopify</span></span></span></li><li style="--x:88.00%;--y:50.00%;--tech-color:#d4b2ff"><span class="tech-counter"><span class="tech-icon" tabindex="0" aria-label="WooCommerce"><span aria-hidden="true">Woo</span><span class="tech-label" aria-hidden="true">WooCommerce</span></span></span></li><li style="--x:76.87%;--y:76.87%;--tech-color:#b9c1ff"><span class="tech-counter"><span class="tech-icon" tabindex="0" aria-label="PHP"><span aria-hidden="true">PHP</span><span class="tech-label" aria-hidden="true">PHP</span></span></span></li><li style="--x:50.00%;--y:88.00%;--tech-color:#ffe477"><span class="tech-counter"><span class="tech-icon" tabindex="0" aria-label="JavaScript"><span aria-hidden="true">JS</span><span class="tech-label" aria-hidden="true">JavaScript</span></span></span></li><li style="--x:23.13%;--y:76.87%;--tech-color:#a6bbff"><span class="tech-counter"><span class="tech-icon" tabindex="0" aria-label="CSS"><span aria-hidden="true">CSS</span><span class="tech-label" aria-hidden="true">CSS</span></span></span></li><li style="--x:12.00%;--y:50.00%;--tech-color:#ffb08b"><span class="tech-counter"><span class="tech-icon" tabindex="0" aria-label="HTML"><span aria-hidden="true">HTML</span><span class="tech-label" aria-hidden="true">HTML</span></span></span></li><li style="--x:23.13%;--y:23.13%;--tech-color:#a8f0d5"><span class="tech-counter"><span class="tech-icon" tabindex="0" aria-label="AI"><span aria-hidden="true">AI</span><span class="tech-label" aria-hidden="true">AI</span></span></span></li></ul></div></section>
 <section id="about" aria-labelledby="about-heading">
@@ -206,23 +214,23 @@ body > header nav a[aria-current="location"] { background: #233e44; color: #b6ff
 <section id="services"><h2>Services</h2><div class="service-grid"><article class="service"><h3>WordPress Development</h3><p>Launch or redesign a mobile-friendly business website that your team can update.</p><p class="features">Business websites · Redesigns · PHP customization</p></article><article class="service"><h3>WooCommerce Development</h3><p>Turn your WordPress site into an online store with a clear product catalog and a straightforward checkout.</p><p class="features">Store setup · Product catalogs · Payment configuration</p></article><article class="service"><h3>Shopify Development</h3><p>Set up a Shopify store with a theme that reflects your brand and makes products easy to find.</p><p class="features">Store setup · Theme customization · Product organization</p></article><article class="service"><h3>Website Maintenance</h3><p>Keep your website up to date with ongoing maintenance and help troubleshooting issues.</p><p class="features">Updates · Troubleshooting · Ongoing support</p></article></div><p><a href="https://wa.me/923411300244" target="_blank" rel="noopener noreferrer">Discuss your project on WhatsApp →</a></p></section>
 <section id="process" aria-labelledby="process-heading">
   <h2 id="process-heading">How I Work</h2>
-  <p class="process-intro">Here’s what you can expect when we work together on a WordPress website, a WooCommerce or Shopify store, or an update to an existing site.</p>
-  <ol class="process-steps">
-    <li><h3>Define the scope</h3><p>We discuss your goals, audience, content, and required features. Then we agree on the platform, deliverables, and timeline.</p></li>
-    <li><h3>Build the website</h3><p>I develop the agreed pages and configure the features your project needs, such as product catalogs, forms, or checkout.</p></li>
-    <li><h3>Review and test</h3><p>You review the build and share feedback. I test the key workflows, including navigation, forms, or checkout where applicable.</p></li>
-    <li><h3>Launch and hand over</h3><p>After approval, I help launch the site and show you how to handle routine updates. We can discuss ongoing maintenance if you need it.</p></li>
+  <p class="process-intro">From the first conversation to handover, here’s what you’ll see at each stage of your website or store project.</p>
+  <ol class="process-timeline">
+    <li><span class="process-number" aria-hidden="true">1</span><h3>Define the scope</h3><p>We discuss your goals, content, and required features before agreeing on the platform and timeline.</p><p class="process-deliverable"><strong>You get</strong> A clear scope and timeline.</p></li>
+    <li><span class="process-number" aria-hidden="true">2</span><h3>Build the website</h3><p>I develop the agreed pages and configure features such as forms, product catalogs, or checkout.</p><p class="process-deliverable"><strong>You get</strong> A working build to review.</p></li>
+    <li><span class="process-number" aria-hidden="true">3</span><h3>Review and test</h3><p>You share feedback. I make the agreed revisions and test the workflows your visitors will use.</p><p class="process-deliverable"><strong>You get</strong> A tested build ready for approval.</p></li>
+    <li><span class="process-number" aria-hidden="true">4</span><h3>Launch and hand over</h3><p>After approval, I help launch the site and show you how to make routine updates.</p><p class="process-deliverable"><strong>You get</strong> A live site and handover guidance.</p></li>
   </ol>
-  <div class="process-brief">
-    <h3>What I’ll ask at the start</h3>
+  <details class="process-checklist">
+    <summary>What should I share before we start?</summary>
     <ul>
-      <li>Is this a new website, a redesign, an online store, or maintenance? If you have a site, what’s its URL?</li>
+      <li>Is this a new website, redesign, online store, or maintenance request? If you have a site, what’s its URL?</li>
       <li>What should visitors be able to do, such as book a service, make an inquiry, or buy a product?</li>
       <li>Which pages, products, and integrations do you need? Do you have content and brand assets ready?</li>
       <li>What’s your target launch date and budget range?</li>
     </ul>
-    <a href="#contact">Get in touch to discuss your project →</a>
-  </div>
+  </details>
+  <a class="button" href="#contact">Discuss your project</a>
 </section>
 <section id="contact"><h2>Get in touch</h2><p>Tell me what you’re building or what you’d like to improve on your existing site.</p><div class="links"><a href="mailto:faheembinsalam@gmail.com">Email</a><a href="tel:+923411300244">+92 341 1300244</a><a href="https://wa.me/923411300244" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://www.linkedin.com/in/faheem-bin-salam-284713121/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.facebook.com/faheem.khan.33046736/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/faheem_bin_salam/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://github.com/faheembinsalam" target="_blank" rel="noopener noreferrer">GitHub</a></div></section>
 </main><footer><div class="wrap footer-content"><span>Faheem Bin Salam</span><a class="back-to-top" href="#top" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></a></div></footer>
